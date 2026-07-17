@@ -1,0 +1,29 @@
+{
+  "name": "محمل الفيديو",
+  "short_name": "محمل الفيديو",
+  "description": "حمّل فيديوهات يوتيوب وفيسبوك وإنستجرام وX بمشاركة الرابط مباشرة",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "share_target": {
+    "action": "/",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>محمل الفيديو</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1>محمل الفيديو</h1>
+      <p>حمّل فيديوهات يوتيوب، فيسبوك، إنستجرام، وX بلصق الرابط</p>
+    </header>
+
+    <form id="url-form" class="url-form">
+      <input
+        id="url-input"
+        type="url"
+        inputmode="url"
+        placeholder="الصق رابط الفيديو هنا..."
+        autocomplete="off"
+        required
+      />
+      <button type="button" id="paste-btn" title="لصق من الحافظة">📋</button>
+      <button type="submit" id="fetch-btn">جلب الفيديو</button>
+    </form>
+
+    <p id="error-msg" class="error-msg" hidden></p>
+
+    <section id="result" class="result" hidden>
+      <img id="result-thumb" class="result__thumb" alt="صورة الفيديو" />
+      <div class="result__info">
+        <h2 id="result-title"></h2>
+        <p id="result-meta"></p>
+      </div>
+      <div class="result__actions">
+        <button class="quality-btn" data-quality="best">أفضل جودة</button>
+        <button class="quality-btn" data-quality="720">720p</button>
+        <button class="quality-btn" data-quality="480">480p</button>
+        <button class="quality-btn" data-quality="audio">صوت فقط (MP3)</button>
+      </div>
+      <p id="download-status" class="download-status" hidden></p>
+    </section>
+
+    <footer class="app__footer">
+      <p>يُرجى استخدام هذه الأداة لتحميل المحتوى الذي تملك حقوقه أو المسموح بتحميله فقط.</p>
+    </footer>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
